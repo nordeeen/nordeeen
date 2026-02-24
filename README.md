@@ -2,19 +2,6 @@
 
 ✨ **Frontend Developer | Lifelong Learner**
 
-Saya adalah seorang **Frontend Developer** yang berfokus pada pembuatan antarmuka web yang modern, responsif, dan memiliki pengalaman pengguna (UX) yang optimal. Saya menikmati proses mengubah desain menjadi kode yang rapi, scalable, dan mudah dirawat.
-
----
-
-## 🚀 Tentang Saya
-
-* 💻 Spesialisasi di pengembangan **Web Frontend**
-* 🎨 Peduli terhadap **UI/UX, detail desain, dan performa**
-* 🌱 Saat ini mendalami **best practices frontend, performance optimization, dan modern JS ecosystem**
-* 🤝 Terbuka untuk kolaborasi dan proyek menarik
-
----
-
 ## 🛠️ Tech Stack & Tools
 
 ### 🚀 Frontend
